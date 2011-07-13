@@ -1,3 +1,3 @@
 Welcome to the pyniscope wiki!
 
-When does ExportSignal takes effect?
+When does ExportSignal take effect?
